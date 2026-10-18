@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronic Store</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #1e3c72, #2a5298, #4facfe);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 430px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 22px;
+            padding: 45px 35px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .logo {
+            font-size: 70px;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        p {
+            color: #f5f5f5;
+            margin-bottom: 32px;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            text-decoration: none;
+            padding: 15px;
+            margin: 16px 0;
+            border-radius: 14px;
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .admin {
+            background: #0d6efd;
+        }
+
+        .customer {
+            background: #198754;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .admin:hover {
+            background: #0b5ed7;
+        }
+
+        .customer:hover {
+            background: #157347;
+        }
+
+        .footer {
+            margin-top: 28px;
+            font-size: 0.85rem;
+            color: #eeeeee;
+            line-height: 1.5;
+        }
+
+        /* ---------- Tablet ---------- */
+        @media (max-width: 768px) {
+            .container {
+                max-width: 400px;
+                padding: 38px 28px;
+            }
+
+            .logo {
+                font-size: 60px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .btn {
+                padding: 14px;
+                font-size: 0.95rem;
+            }
+        }
+
+        /* ---------- Mobile ---------- */
+        @media (max-width: 480px) {
+            body {
+                padding: 15px;
+                align-items: center;
+            }
+
+            .container {
+                max-width: 100%;
+                padding: 30px 20px;
+                border-radius: 18px;
+            }
+
+            .logo {
+                font-size: 52px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            p {
+                font-size: 0.92rem;
+                margin-bottom: 24px;
+            }
+
+            .btn {
+                padding: 13px;
+                font-size: 0.92rem;
+                border-radius: 12px;
+            }
+
+            .footer {
+                font-size: 0.75rem;
+            }
+        }
+
+        /* ---------- Very Small Devices ---------- */
+        @media (max-width: 320px) {
+            .container {
+                padding: 24px 16px;
+            }
+
+            .logo {
+                font-size: 44px;
+            }
+
+            h1 {
+                font-size: 1.3rem;
+            }
+
+            .btn {
+                font-size: 0.85rem;
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="logo">🛒</div>
+
+        <h1>Electronic Store</h1>
+
+        <p>Welcome to the Online Electronic Shopping Portal</p>
+
+        <a href="AdminLogin.jsp" class="btn admin">
+            🔐 Admin Login
+        </a>
+
+        <a href="CustomerLogin.html" class="btn customer">
+            👤 Customer Login
+        </a>
+
+        <div class="footer">
+            © 2026 Electronic Store Management System
+        </div>
+    </div>
+
+</body>
+</html>
